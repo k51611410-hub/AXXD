@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Axxion Digital</title>
+	<style type="text/css">
+		body {
+			margin: 0;
+			padding: 20px;
+			font-family: sans-serif;
+			background: radial-gradient(circle, rgb(255, 12, 73), rgb(17, 0, 255));
+			background-attachment: fixed;
+			color: white;
+		}
+
+		.header-logos {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			margin-bottom: 30px;
+		}
+		#src0 {
+			width: 80px;
+			height: 80px;
+		}
+		#src1 {
+			width: 180px;
+			height: auto;
+		}
+
+		/* Contenedor Grid/Flex para las Tarjetas */
+		.contenedor-servicios {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 30px;
+			justify-content: center;
+			max-width: 1200px;
+			margin: 0 auto;
+		}
+
+		/* Estructura de cada Tarjeta de Servicio */
+		.tarjeta {
+			background: rgba(255, 255, 255, 0.1);
+			backdrop-filter: blur(5px);
+			border-radius: 10px;
+			padding: 20px;
+			width: 320px; /* Ancho ideal para PC y móvil */
+			box-sizing: border-box;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			text-align: center;
+			box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+		}
+
+		/* Imagen principal del servicio */
+		.tarjeta .imagen-principal {
+			width: 100%;
+			height: 180px;
+			object-fit: cover;
+			border-radius: 5px;
+			margin-bottom: 15px;
+		}
+
+		/* Títulos y Textos */
+		.tarjeta h2 {
+			font-size: 22px;
+			margin: 10px 0;
+			font-weight: bolder;
+		}
+		.tarjeta p {
+			font-size: 15px;
+			height: 45px; /* alineación del texto */
+			margin-bottom: 15px;
+		}
+
+		.boton-mas {
+			background: linear-gradient(to bottom, rgb(66, 0, 171), rgb(255, 0, 85));
+			padding: 10px 20px;
+			border-radius: 5px;
+			text-decoration: none;
+			color: white;
+			font-weight: bold;
+			margin-top: auto;
+			transition: transform 0.2s;
+		}
+		.boton-mas:hover {
+			transform: scale(1.05);
+		}
+
+		/* Adaptación para Celulares */
+		@media (max-width: 480px) {
+			body {
+				padding: 10px;
+			}
+			.header-logos {
+				flex-direction: column;
+				gap: 15px;
+			}
+			.tarjeta {
+				width: 100%;
+			}
+		}
+	</style>
+</head>
+<body>
+
+	<div class="header-logos">
+		<img id="src0" src="Fondos/Logo.png">
+		<img id="src1" src="Fondos/Logo1.png">
+	</div>
+
+	<div class="contenedor-servicios">
+
+		<div class="tarjeta">
+			<a href="Diseñador Web.html">
+				<img class="imagen-principal" src="Imagenes/Diseno-web-contenido-profesional-2.jpg" />
+			</a>
+			<h2>Diseñador Web</h2>
+			<p>Prestación de servicios de un experto en diseño web.</p>
+			<a class="boton-mas" href="Diseñador Web.html" target="_blank">Más Información</a>
+		</div>
+
+		<div class="tarjeta">
+			<a href="Diseñador Gráfico.html">
+				<img class="imagen-principal" src="Imagenes/trabajar-de-disenador-grafico.jpg" />
+			</a>
+			<h2>Diseñador Gráfico</h2>
+			<p>Prestación de servicios de un diseñador gráfico.</p>
+			<a class="boton-mas" href="Diseñador Gráfico.html" target="_blank">Más Información</a>
+		</div>
+
+		<div class="tarjeta">
+			<a href="Instalación de camáras de seguridad.html">
+				<img class="imagen-principal" src="Imagenes/images (7).jpg" />
+			</a>
+			<h2>Cámaras de Seguridad</h2>
+			<p>Servicio de instalación de cámaras de seguridad.</p>
+			<a class="boton-mas" href="Instalación de camáras de seguridad.html" target="_blank">Más Información</a>
+		</div>
+
+		<!-- Servicio 4 -->
+		<div class="tarjeta">
+			<a href="Mantenimiento y Reparación de PC.html">
+				<img class="imagen-principal" src="Imagenes/images (7)1.jpg" />
+			</a>
+			<h2>Mantenimiento de PC</h2>
+			<p>Contrate el servicio de mantenimiento/reparación de su PC.</p>
+			<a class="boton-mas" href="Mantenimiento y Reparación de PC.html" target="_blank">Más Información</a>
+		</div>
+
+		<!-- Servicio 5 -->
+		<div class="tarjeta">
+			<a href="Técnico en Electrónica.html">
+				<img class="imagen-principal" src="Imagenes//tec_electronica.jpg" />
+			</a>
+			<h2>Técnico en Electrónica</h2>
+			<p>Mantenimiento a redes eléctricas y aparatos de su casa.</p>
+			<a class="boton-mas" href="Técnico en Electrónica.html" target="_blank">Más Información</a>
+		</div>
+
+		<div class="tarjeta">
+			<a href="Programador de Aplicaciones.html">
+				<img class="imagen-principal" src="Imagenes/aplicaciones moviles.png" />
+			</a>
+			<h2>Programador de Apps</h2>
+			<p>Contrate el servicio de un programador de apps para dar vida a su idea.</p>
+			<a class="boton-mas" href="Programador de Aplicaciones.html" target="_blank">Más Información</a>
+		</div>
+
+	</div>
+
+</body>
+</html>
